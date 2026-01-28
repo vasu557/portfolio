@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vasu Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="scrollToSection('home')">VASU.</div>
+
+  <nav class="nav-center">
+    <a onclick="scrollToSection('about')">About</a>
+    <a onclick="scrollToSection('achievements')">Achievements</a>
+    <a onclick="scrollToSection('mini')">Mini Projects</a>
+    <a onclick="scrollToSection('projects')">Projects</a>
+    <a onclick="scrollToSection('internships')">Internships</a>
+    <a onclick="scrollToSection('skills')">Skills</a>
+    <a class="contact-btn" onclick="scrollToSection('contact')">Contact</a>
+  </nav>
+
+  <div class="theme" onclick="toggleTheme()">🌙</div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container hero-container">
+
+    <div class="hero-img">
+      <img src="vasu.jpg" alt="Vasu">
+    </div>
+
+    <div class="hero-text">
+      <h1>RONGALA VASU</h1>
+      <p class="subtitle">Aspiring Student • Full-Stack Developer • AWS Enthusiast</p>
+
+      <div class="hero-buttons">
+        <a class="btn primary" href="resume.pdf" download>Download Resume</a>
+        <a class="btn outline" onclick="scrollToSection('projects')">View Projects</a>
+      </div>
+
+      <div class="hero-links">
+        <a href="https://github.com/vasu557" target="_blank">GitHub</a> •
+        <a href="https://www.linkedin.com/in/vasu-rongala/" target="_blank">LinkedIn</a> •
+        <a href="mailto:vasurongala11@gmail.com">Email</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science student with strong knowledge in HTML, CSS, JavaScript and MySQL, and good understanding of Data Structures and Algorithms (DSA). I also have hands-on experience with AWS Cloud services. I am interested in Full-Stack Development and Cloud Computing, enjoy learning new technologies and building real-world projects, and I am looking for an entry-level Software Developer or Cloud Engineer role where I can apply my skills and grow my career.
+    </p>
+    <p><b>Education:</b> B.Tech in CSE, Aditya University (2022 – 2026)</p>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="achievements">
+  <div class="container">
+    <h2>Achievements</h2>
+
+    <div class="achievements-wrapper">
+      <button class="slide-btn left" onclick="slideLeft()">❮</button>
+
+      <div class="achievements-container" id="achieveTrack">
+
+        <div class="ach-card">
+          <h3>☁ AWS Certified Developer – Associate</h3>
+          <p>Proficient in developing and maintaining applications on AWS Cloud.</p>
+        </div>
+
+        <div class="ach-card">
+          <h3>🧪 Postman API Fundamentals Student Expert</h3>
+          <p>Hands-on experience in building and testing APIs with Postman.</p>
+        </div>
+
+        <div class="ach-card">
+          <h3>🌐 CCNA: Introduction to Networks</h3>
+          <p>Strong foundation in networking concepts and Cisco technologies.</p>
+        </div>
+
+        <div class="ach-card">
+          <h3>🐳 Docker Essentials: Developer Introduction</h3>
+          <p>Understanding of Docker containers and image-based deployments.</p>
+        </div>
+
+        <div class="ach-card">
+          <h3>🐧 NDG Linux Unhatched</h3>
+          <p>Basic skills in Linux command line and system operations.</p>
+        </div>
+
+      </div>
+
+      <button class="slide-btn right" onclick="slideRight()">❯</button>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER SECTIONS -->
+
+
+<section id="mini">
+  <div class="container">
+    <h2>Mini Projects</h2>
+
+    <div class="mini-grid">
+
+      <!-- QR Code Generator -->
+      <div class="mini-card">
+        <div class="mini-head">
+          <h3>📱 QR Code Generator</h3>
+          <a href="#" class="mini-btn">GitHub</a>
+        </div>
+        <p>Web app that generates QR codes for any text or URL using JavaScript.</p>
+        <div class="mini-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+      <!-- Stopwatch -->
+      <div class="mini-card">
+        <div class="mini-head">
+          <h3>⏱ Stopwatch</h3>
+          <a href="#" class="mini-btn">GitHub</a>
+        </div>
+        <p>Simple stopwatch application with start, stop and reset functionality.</p>
+        <div class="mini-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+      <!-- Random Password Generator -->
+      <div class="mini-card">
+        <div class="mini-head">
+          <h3>🔐 Random Password Generator</h3>
+          <a href="#" class="mini-btn">GitHub</a>
+        </div>
+        <p>Generates strong random passwords using customizable length and characters.</p>
+        <div class="mini-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+      <!-- Quiz App -->
+      <div class="mini-card">
+        <div class="mini-head">
+          <h3>🎯 Quiz App for Children</h3>
+          <a href="#" class="mini-btn">GitHub</a>
+        </div>
+        <p>Fun quiz game for kids with score tracking and interactive questions.</p>
+        <div class="mini-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <div class="project-head">
+          <h3>☁️ AWS RDS Backup & Restore Automation</h3>
+          <a href="#" class="project-btn" target="_blank">GitHub</a>
+        </div>
+
+        <p>
+          Automated backup, restore, and snapshot lifecycle of AWS RDS databases
+          using Lambda, CloudWatch, and Boto3.
+        </p>
+
+        <div class="project-tags">
+          <span>AWS</span>
+          <span>Lambda</span>
+          <span>Boto3</span>
+          <span>RDS</span>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-head">
+          <h3>📡 Real-Time Serverless Video Streaming Platform</h3>
+          <a href="#" class="project-btn" target="_blank">GitHub</a>
+        </div>
+
+        <p>
+          Serverless real-time video streaming platform using AWS IVS, S3, DynamoDB,
+          Lambda and React with authentication & comments.
+        </p>
+
+        <div class="project-tags">
+          <span>AWS IVS</span>
+          <span>Lambda</span>
+          <span>S3</span>
+          <span>DynamoDB</span>
+          <span>React</span>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <div class="project-head">
+          <h3>🎬 Movie Recommendation System</h3>
+          <a href="#" class="project-btn" target="_blank">GitHub</a>
+        </div>
+
+        <p>
+          Content-based recommendation system using TF-IDF and cosine similarity
+          with Streamlit UI.
+        </p>
+
+        <div class="project-tags">
+          <span>Python</span>
+          <span>Flask</span>
+          <span>Streamlit</span>
+          <span>ML</span>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card">
+        <div class="project-head">
+          <h3>🏥 Hospital Management System</h3>
+          <a href="#" class="project-btn" target="_blank">GitHub</a>
+        </div>
+
+        <p>
+          Web-based hospital management system for managing patients, doctors,
+          appointments, billing, and reports.
+        </p>
+
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>MySQL</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="internships">
+  <div class="container">
+    <h2>Internships</h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+
+        <div class="timeline-card">
+          <h3>AWS Development Intern — Technical Hub</h3>
+          <span class="timeline-date">Jun 2024 – Aug 2024</span>
+
+          <ul>
+            <li>Explored AWS Cloud Foundations (EC2, S3, Lambda, IAM).</li>
+            <li>Automated lifecycle management of EC2 instances using Python + Boto3.</li>
+            <li>Created automated backups using snapshots & CloudWatch scheduling.</li>
+            <li>Designed deployments using AWS CloudFormation (IaC).</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <h3>Programming</h3>
+        <div class="skill-tags">
+          <span>C</span><span>C++</span><span>Java</span><span>Python</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3>Web & Backend</h3>
+        <div class="skill-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          <span>Node.js</span><span>MySQL</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3>Cloud</h3>
+        <div class="skill-tags">
+          <span>AWS</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3>Tools</h3>
+        <div class="skill-tags">
+          <span>Pega</span><span>Git/GitHub</span><span>Postman</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+
+    <div class="contact-card">
+      <p><b>Email:</b> 
+        <a href="vasurongala11@gmail.com" target="_blank">
+          vasurongala11@gmail.com
+        </a>
+      
+      
+      </p>
+      <p><b>Phone:</b> +91 9989371243</p>
+      <p><b>LinkedIn:</b>
+        <a href="https://www.linkedin.com/in/vasu-rongala/" target="_blank">
+          linkedin.com/in/vasu-rongala
+        </a>
+      </p>
+      <p><b>GitHub:</b>
+        <a href="https://github.com/vasu557" target="_blank">
+          github.com/vasu557
+        </a>
+      </p>
+      <p><b>Location:</b> Kakinada, Andhra Pradesh</p>
+    </div>
+  </div>
+</section>
+
+
+</body>
+</html>
